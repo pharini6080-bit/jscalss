@@ -1,0 +1,63 @@
+body {
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 100vh;
+  margin: 0;
+  background-image: url(pngtree-vector-school-bag-calculator-cyan-cartoon-banner-image_166801.jpg);
+  background-position: center;
+
+}
+
+.calculator {
+  background-color: #122331;
+  padding: 15px;
+  border-radius: 8px;
+  width: 260px;
+}
+
+#display {
+  width: 100%;
+  height: 40px;
+  font-size: 15px;
+  text-align: right;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 8px;
+  background-color:white;
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+button {
+  height: 50px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #444;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #666;
+}
+
+.equal {
+  grid-column: span 2;
+  background-color: #598eb9;
+  color: white;
+}
+
+.equal:hover {
+  background-color: #2f3f54;
+}
